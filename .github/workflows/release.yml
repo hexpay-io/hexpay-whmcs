@@ -34,7 +34,8 @@ jobs:
           fi
       - run: composer install --no-dev --no-interaction --no-progress
       - run: bin/build-release.sh
-      - run: cd dist && sha256sum *.zip > SHA256SUMS
+      # Fixed name for the permanent link releases/latest/download/hexpay-whmcs.zip (WHMCS Marketplace).
+      - run: cd dist && cp hexpay-whmcs-*.zip hexpay-whmcs.zip && sha256sum *.zip > SHA256SUMS
       - env:
           GH_TOKEN: ${{ github.token }}
         run: gh release create "$GITHUB_REF_NAME" dist/*.zip dist/SHA256SUMS --verify-tag --generate-notes --title "$GITHUB_REF_NAME"

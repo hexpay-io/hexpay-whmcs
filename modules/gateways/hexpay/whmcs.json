@@ -7,8 +7,13 @@
     "description": {
         "name": "Hex Pay",
         "tagline": "Accept crypto as easily as a card: USDT and TON straight to your wallet.",
-        "short": "Non-custodial crypto payments on TON. Clients pay invoices in USDT, TON and other coins; invoices are marked Paid automatically.",
-        "long": "Hex Pay adds a \"Pay with crypto\" button to WHMCS invoices. Funds go to the merchant's wallet (non-custodial). Payments are confirmed by signed webhooks; invoices in other currencies are paid through WHMCS \"Convert To For Processing\"."
+        "long": "Hex Pay adds a \"Pay with crypto\" button to WHMCS invoices. Funds go to the merchant's wallet (non-custodial). Payments are confirmed by signed webhooks; invoices in other currencies are paid through WHMCS \"Convert To For Processing\".",
+        "features": [
+            "USDT, TON and other coins on TON",
+            "Funds go straight to your wallet (non-custodial)",
+            "Invoices are marked Paid automatically",
+            "Demo mode without an API token"
+        ]
     },
     "logo": {
         "filename": "logo.png"
