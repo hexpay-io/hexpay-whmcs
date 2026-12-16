@@ -17,6 +17,7 @@ jobs:
       fail-fast: false
       matrix:
         php: ['8.1', '8.2', '8.3', '8.4']
+        illuminate: [''] # from composer.lock
         include:
           # The version shipped with WHMCS 8.13.
           - php: '8.1'
@@ -36,7 +37,7 @@ jobs:
           ILLUMINATE: ${{ matrix.illuminate }}
         run: |
           composer config audit.block-insecure false
-          composer require --dev --no-interaction --no-progress --no-audit -W "illuminate/database:$ILLUMINATE"
+          composer require --dev --no-interaction --no-progress --no-audit --ignore-platform-req=php+ -W "illuminate/database:$ILLUMINATE"
       - run: vendor/bin/phpunit --no-progress
 
   lint-php74:
