@@ -1,0 +1,5 @@
+/vendor/
+/dist/
+/.phpunit.cache/
+/modules/gateways/hexpay/vendor/
+.DS_Store

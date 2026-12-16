@@ -1,0 +1,33 @@
+{
+    "name": "hexpay/whmcs-gateway",
+    "description": "Hex Pay payment gateway module for WHMCS (development only: the module itself ships without Composer)",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "paragonie/sodium_compat": "^1.21"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "illuminate/database": "^10.0"
+    },
+    "suggest": {
+        "ext-sodium": "Native Ed25519 verification; the bundled sodium_compat is used otherwise",
+        "ext-bcmath": "Required at runtime"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "HexPay\\Whmcs\\": "modules/gateways/hexpay/lib/",
+            "HexPay\\Whmcs\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "release": "bin/build-release.sh"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

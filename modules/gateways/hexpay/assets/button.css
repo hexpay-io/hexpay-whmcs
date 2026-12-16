@@ -1,0 +1,43 @@
+/* Only .hexpay-* selectors; what themes set on button/div is reset explicitly. */
+.hexpay-form { display: block; margin: 8px 0; padding: 0; border: 0; background: none; text-align: inherit; }
+.hexpay-btn {
+  box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  width: auto; max-width: 100%; height: auto; min-height: 44px; margin: 0; padding: 10px 22px;
+  border: 1px solid transparent; border-radius: 10px; box-shadow: none; background-image: none;
+  font: 600 15px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  letter-spacing: normal; text-transform: none; text-decoration: none; text-shadow: none; white-space: nowrap;
+  vertical-align: middle; cursor: pointer; -webkit-appearance: none; appearance: none;
+  transition: opacity .15s ease, transform .05s ease;
+}
+.hexpay-btn:hover { opacity: .9; text-decoration: none; }
+.hexpay-btn:active { transform: translateY(1px); }
+.hexpay-btn:focus { outline: none; }
+.hexpay-btn:focus-visible { outline: 3px solid #568AC4; outline-offset: 2px; }
+.hexpay-btn__logo { display: inline-flex; flex: none; width: 18px; height: 20px; margin: 0; }
+.hexpay-btn__logo svg { display: block; width: 100%; height: 100%; }
+.hexpay-btn > span { color: inherit; font: inherit; }
+
+/* Custom properties keep the colours when the theme styles button:hover. */
+.hexpay-btn--dark, .hexpay-btn--auto { --hexpay-bg: #111418; --hexpay-fg: #ffffff; --hexpay-bd: #111418; }
+.hexpay-btn--light { --hexpay-bg: #ffffff; --hexpay-fg: #111418; --hexpay-bd: #d0d5dc; }
+.hexpay-btn--dark, .hexpay-btn--dark:hover, .hexpay-btn--dark:focus,
+.hexpay-btn--light, .hexpay-btn--light:hover, .hexpay-btn--light:focus,
+.hexpay-btn--auto, .hexpay-btn--auto:hover, .hexpay-btn--auto:focus {
+  background-color: var(--hexpay-bg); color: var(--hexpay-fg); border-color: var(--hexpay-bd);
+}
+/* Auto contrasts with the page, not with the OS. button.js sets data-hexpay-scheme; without JS the theme's dark-mode markers decide. */
+html.dark .hexpay-btn--auto, body.dark .hexpay-btn--auto,
+html.dark-mode .hexpay-btn--auto, body.dark-mode .hexpay-btn--auto,
+html.theme-dark .hexpay-btn--auto, body.theme-dark .hexpay-btn--auto,
+html.lagom-dark-mode .hexpay-btn--auto, body.lagom-dark-mode .hexpay-btn--auto,
+[data-theme="dark"] .hexpay-btn--auto, [data-bs-theme="dark"] .hexpay-btn--auto,
+.hexpay-btn.hexpay-btn--auto[data-hexpay-scheme="dark"] { --hexpay-bg: #ffffff; --hexpay-fg: #111418; --hexpay-bd: #d0d5dc; }
+.hexpay-btn.hexpay-btn--auto[data-hexpay-scheme="light"] { --hexpay-bg: #111418; --hexpay-fg: #ffffff; --hexpay-bd: #111418; }
+
+.hexpay-notice {
+  box-sizing: border-box; display: block; margin: 8px 0; padding: 10px 14px; border-radius: 8px; border: 1px solid;
+  font: 400 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  text-align: left; text-transform: none; letter-spacing: normal;
+}
+.hexpay-notice--info { background-color: #eef4fb; color: #1d3a5c; border-color: #c9dbef; }
+.hexpay-notice--warning { background-color: #fff6e5; color: #5c3d00; border-color: #f0d9a8; }
