@@ -42,9 +42,12 @@ foreach (['ClientAreaPageCart', 'ClientAreaPageAddFunds', 'ClientAreaPageMassPay
         }
         try {
             // Add Funds and Mass Pay create invoices in the client's own currency.
-            $currency = $hexpayHook === 'ClientAreaPageCart'
-                ? (string) ($vars['currency']['code'] ?? '')
-                : $module->invoices->clientCurrencyCode((int) $module->platform->currentClientId());
+            if ($hexpayHook === 'ClientAreaPageCart') {
+                $currency = (string) ($vars['currency']['code'] ?? '');
+            } else {
+                $clientId = $module->platform->currentClientId();
+                $currency = $clientId === null ? '' : $module->invoices->clientCurrencyCode($clientId);
+            }
             if ($currency === '' || $module->currencies->canPay($currency)) {
                 return [];
             }

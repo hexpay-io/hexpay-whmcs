@@ -66,7 +66,7 @@ final class ApiClient
                 $methods[] = $method;
             }
         }
-        return $methods;
+        return array_values(array_unique($methods));
     }
 
     /** @return list<array<string,mixed>> raw items ({symbol, name, sign, minorUnit}) */

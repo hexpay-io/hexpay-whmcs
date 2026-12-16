@@ -20,7 +20,7 @@ mkdir -p "$STAGE/modules/gateways/callback" "$STAGE/includes/hooks"
 cp modules/gateways/hexpay.php "$STAGE/modules/gateways/"
 cp modules/gateways/callback/hexpay.php "$STAGE/modules/gateways/callback/"
 cp includes/hooks/hexpay.php "$STAGE/includes/hooks/"
-rsync -a --exclude vendor modules/gateways/hexpay/ "$STAGE/modules/gateways/hexpay/"
+rsync -a --exclude vendor --exclude .DS_Store modules/gateways/hexpay/ "$STAGE/modules/gateways/hexpay/"
 
 # Bundle sodium_compat for servers without ext-sodium (only runtime files).
 SC="$STAGE/modules/gateways/hexpay/vendor/sodium_compat"

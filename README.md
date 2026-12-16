@@ -14,7 +14,7 @@ Designed to work with any client theme: no template edits are needed. No Compose
 
 ## Installation
 
-1. Unpack `hexpay-whmcs-<version>.zip` into the WHMCS root directory. It adds:
+1. Download `hexpay-whmcs-<version>.zip` from [Releases](https://github.com/hexpay-io/hexpay-whmcs/releases/latest) and unpack it into the WHMCS root directory. It adds:
    ```
    modules/gateways/hexpay.php
    modules/gateways/callback/hexpay.php
@@ -85,7 +85,7 @@ Clients only see "Crypto payments are temporarily unavailable". The reason and t
 | Currency is not accepted | Set **Convert To For Processing**, see [Currencies](#currencies). |
 | Webhook rejected, `signAt` is off | Sync the server clock (NTP). |
 
-Contacting support, include the `trace_id` from the log entry.
+For support, email support@hexpay.io and include the `trace_id` from the log entry.
 
 ## Uninstalling
 
