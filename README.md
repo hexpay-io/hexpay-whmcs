@@ -94,3 +94,7 @@ Move unpaid invoices to another gateway, deactivate Hex Pay and delete the files
 ## Privacy
 
 Hex Pay receives the invoice id, amount, currency and technical data (module and WHMCS versions, a random install id). Names, emails, addresses and other client data are never sent.
+
+## License
+
+[MIT](LICENSE). The bundled sodium_compat library has its own license (ISC).

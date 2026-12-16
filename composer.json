@@ -2,7 +2,7 @@
     "name": "hexpay/whmcs-gateway",
     "description": "Hex Pay payment gateway module for WHMCS (development only: the module itself ships without Composer)",
     "type": "project",
-    "license": "proprietary",
+    "license": "MIT",
     "require": {
         "php": ">=8.1",
         "ext-curl": "*",

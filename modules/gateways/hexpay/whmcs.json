@@ -2,7 +2,7 @@
     "schema": "1.0",
     "type": "whmcs-gateways",
     "name": "hexpay",
-    "license": "proprietary",
+    "license": "MIT",
     "category": "payments",
     "description": {
         "name": "Hex Pay",

@@ -29,7 +29,7 @@ cp -R vendor/paragonie/sodium_compat/{autoload.php,autoload-php7.php,LICENSE,src
   cp -R vendor/paragonie/sodium_compat/{autoload.php,LICENSE,src,lib} "$SC/"
 [ -d vendor/paragonie/sodium_compat/namespaced ] && cp -R vendor/paragonie/sodium_compat/namespaced "$SC/"
 
-cp README.md "$STAGE/modules/gateways/hexpay/README.md"
+cp README.md LICENSE "$STAGE/modules/gateways/hexpay/"
 
 # Syntax check every PHP file that ships.
 find "$STAGE" -name '*.php' -not -path '*/sodium_compat/*' -print0 | xargs -0 -n1 php -l >/dev/null
